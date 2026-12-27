@@ -1,5 +1,5 @@
 schema = 1
-id = "com.hihusky.Developer"
+id = "io.github.runnuo.Developer"
 runtime_id = "developer"
 kind = "role"
 version = "0.0.1"

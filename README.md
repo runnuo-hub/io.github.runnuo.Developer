@@ -2,7 +2,7 @@
 
 Software engineering, debugging, code review & repository workflows
 
-This repository maintains the Nuo Hub distribution recipe for `com.hihusky.Developer` on Linux x86-64. Desktop identifies this package as `developer`. The publisher maintains the implementation separately.
+This repository maintains the Nuo Hub distribution recipe for `io.github.runnuo.Developer` on Linux x86-64. Desktop identifies this package as `developer`. The publisher maintains the implementation separately.
 
 - [Package recipe](package.toml) records the runtime ID, version, server digest and content hashes.
 - [Listing](metainfo.toml) supplies the display name, summary and developer namespace.
