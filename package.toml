@@ -1,0 +1,11 @@
+schema = 1
+id = "com.hihusky.Developer"
+runtime_id = "developer"
+kind = "role"
+version = "0.0.1"
+target = "linux-x86_64"
+digest = "dc79e4afbe34f8df7a1c6079b5e60cee446a39b794cf2b3739495890f317f5b8"
+
+[files]
+"agent.toml" = "d648b23e3b7b05fff430894e08dafd759449fbc3f04021c04af1c65972f51705"
+"prompt.md" = "a24c2982b87efd413ef36a22dca4cdc6f441472ed374576265fcdbc5825ec916"
