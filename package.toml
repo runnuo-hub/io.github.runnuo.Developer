@@ -1,7 +1,7 @@
 schema = 1
 id = "io.github.runnuo.Developer"
 runtime_id = "developer"
-kind = "role"
+kind = "agent"
 version = "0.0.2"
 target = "linux-x86_64"
 digest = "f275e48c7fe29dcbab6ed6859fb923e3991fa8e2d23ab8dba4f8eafc6f8b5161"
