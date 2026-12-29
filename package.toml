@@ -2,10 +2,10 @@ schema = 1
 id = "io.github.runnuo.Developer"
 runtime_id = "developer"
 kind = "role"
-version = "0.0.1"
+version = "0.0.2"
 target = "linux-x86_64"
-digest = "dc79e4afbe34f8df7a1c6079b5e60cee446a39b794cf2b3739495890f317f5b8"
+digest = "f275e48c7fe29dcbab6ed6859fb923e3991fa8e2d23ab8dba4f8eafc6f8b5161"
 
 [files]
-"agent.toml" = "d648b23e3b7b05fff430894e08dafd759449fbc3f04021c04af1c65972f51705"
-"prompt.md" = "a24c2982b87efd413ef36a22dca4cdc6f441472ed374576265fcdbc5825ec916"
+"agent.toml" = "104d822d0ffc3a2b1365541d4ba33c64c81b321141863cf2237a4d213a9a350f"
+"prompt.md" = "9e9e8c20a0fd51b8af86fb051fa1d492985e35a81fa1885da1482ffa8147d8c9"
